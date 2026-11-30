@@ -184,7 +184,7 @@
     "years": "",
     "dept": "Biokémiai Intézet",
     "featured": true,
-    "img": "kepek/szent_gyorgyi_albert.jpg",
+    "img": "kepek/szent-gyorgyi_albert.jpg",
     "bio": "<p><b>Dr. Szent-Györgyi Albert</b></p><p><b>Intézmény:</b><br>Biokémiai Intézet</p>"
   },
   {
@@ -778,7 +778,7 @@
     "years": "",
     "dept": "Szemészeti Klinika",
     "featured": false,
-    "img": "kepek/ifj_imre_jozsef.jpg",
+    "img": "kepek/imre_jozsef.jpg",
     "bio": "<p><b>Dr. Ifj. Imre József</b></p><p><b>Intézmény:</b><br>Szemészeti Klinika</p>"
   },
   {
@@ -838,11 +838,11 @@
     "bio": "<p><b>Dr. Kálmánchey Rozália</b></p><p><b>Intézmény:</b><br>Gyermekgyógyászati Klinika</p>"
   },
   {
-    "name": "Dr. Kézdmárky Tivadar",
+    "name": "Dr. Kézmárszky Tivadar",
     "years": "",
     "dept": "Szülészeti és Nőgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/kezdmarky_tivadar.jpg",
+    "img": "kepek/kezmarszky_tivadar.jpg",
     "bio": "<p><b>Dr. Kézdmárky Tivadar</b></p><p><b>Intézmény:</b><br>Szülészeti és Nőgyógyászati Klinika</p>"
   },
   {
