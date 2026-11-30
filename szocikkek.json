@@ -75,7 +75,7 @@
     "years": "1900 – 1980",
     "dept": "Belgyógyászati és Onkológiai Klinika",
     "featured": true,
-    "img": "kepek/dr_kelemen_ende.jpg",
+    "img": "kepek/kelemen_ende.jpg",
     "docx_file": "Kelemen Ende (Belgyógyászati és Onkológiai Klinika).docx",
     "bio": "<p><b>Dr. Kelemen Ende orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Belgyógyászati és Onkológiai Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -125,7 +125,7 @@
     "years": "1900 – 1980",
     "dept": "Belgyógyászati- és Onkológiai Klinika",
     "featured": true,
-    "img": "kepek/dr_magyar_imre.jpg",
+    "img": "kepek/magyar_imre.jpg",
     "docx_file": "Magyar Imre (Belgyógyászati- és Onkológiai Klinika).docx",
     "bio": "<p><b>Dr. Magyar Imre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Belgyógyászati- és Onkológiai Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -184,7 +184,7 @@
     "years": "1893 – 1986",
     "dept": "Biokémiai Intézet",
     "featured": true,
-    "img": "kepek/szentgyorgyi_albert.jpg",
+    "img": "kepek/szent-gyorgyi_albert.jpg",
     "docx_file": "- Szent-Györgyi Albert (Biokémiai Intézet) -.docx",
     "bio": "<p><b>Szent-Györgyi Albert (Budapest, 1893. szeptember 16. – Woods Hole/Massachusetts, USA, 1986. október 22.) Nobel-díjas orvos, biokémikus, egyetemi tanár, akadémikus. A C-vitamin izolálásáért és a biológiai oxidáció kutatásáért 1937-ben Nobel-díjjal kitüntetett tudós.</b></p><p><b>Intézmények:</b><br>A Szegedi Tudományegyetem professzora és rektora (1940/41), majd a budapesti Biokémiai Intézet alapító igazgatója (1945–1947).</p><p><b>Kiemelkedő tevékenységei, munkássága:</b><br>A C-vitamin (aszkorbinsav) tömeges előállítása szegedi paprikából, a citrátkör (Szent-Györgyi–Krebs-ciklus) lépéseinek tisztázása, az aktin-miozin izomfehérje-komplex felfedezése.</p><p><b>Közéleti tisztségei, kitüntetései:</b><br>Orvosi Nobel-díj (1937), Corvin-koszorú (1937), Kossuth-díj (1948), Albert Lasker-díj (1954), nemzetgyűlési képviselő.</p>",
     "id": "szentgyorgyi"
@@ -315,7 +315,7 @@
     "years": "1900 – 1980",
     "dept": "Gyógyszerészi Szerves Vegytan",
     "featured": false,
-    "img": "kepek/dr_clauder_ott.jpg",
+    "img": "kepek/clauder_ott.jpg",
     "docx_file": "Clauder Ottó (Gyógyszerészi Szerves Vegytan).docx",
     "bio": "<p><b>Dr. Clauder Ottó orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Gyógyszerészi Szerves Vegytan kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -335,7 +335,7 @@
     "years": "1900 – 1980",
     "dept": "Gyermekgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_cserh_ti_endre.jpg",
+    "img": "kepek/cserhati_endre.jpg",
     "docx_file": "Cserháti Endre (Gyermekgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Cserháti Endre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Gyermekgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -345,7 +345,7 @@
     "years": "1900 – 1980",
     "dept": "Fogorvostudományi Kar",
     "featured": false,
-    "img": "kepek/dr_csiba_rp_d.jpg",
+    "img": "kepek/csiba_arpad.jpg",
     "docx_file": "Csiba Árpád (Fogorvostudományi Kar).docx",
     "bio": "<p><b>Dr. Csiba Árpád orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Fogorvostudományi Kar kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -465,7 +465,7 @@
     "years": "1900 – 1980",
     "dept": "Gyermekgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_fon_ren_e.jpg",
+    "img": "kepek/fono_renee.jpg",
     "docx_file": "Fonó Renée (Gyermekgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Fonó Renée orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Gyermekgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -505,7 +505,7 @@
     "years": "1900 – 1980",
     "dept": "Fogorvostudományi Kar",
     "featured": false,
-    "img": "kepek/dr_f_ldv_ri_imre.jpg",
+    "img": "kepek/foldvari_imre.jpg",
     "docx_file": "Földvári Imre (Fogorvostudományi Kar).docx",
     "bio": "<p><b>Dr. Földvári Imre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Fogorvostudományi Kar kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -675,7 +675,7 @@
     "years": "1900 – 1980",
     "dept": "II. sz. Belgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_haynal_imre.jpg",
+    "img": "kepek/haynal_imre.jpg",
     "docx_file": "Haynal Imre (II. sz. Belgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Haynal Imre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem II. sz. Belgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -685,7 +685,7 @@
     "years": "1900 – 1980",
     "dept": "Sebészeti, Transzplantációs és Gasztroenterológiai Klinika",
     "featured": false,
-    "img": "kepek/dr_hedri_endre.jpg",
+    "img": "kepek/hedri_endre.jpg",
     "docx_file": "Hedri Endre (Sebészeti, Transzplantációs és Gasztroenterológiai Klinika).docx",
     "bio": "<p><b>Dr. Hedri Endre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Sebészeti, Transzplantációs és Gasztroenterológiai Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -735,7 +735,7 @@
     "years": "1900 – 1980",
     "dept": "Általános kór- és gyógytan",
     "featured": false,
-    "img": "kepek/dr_h_gyes_endre.jpg",
+    "img": "kepek/hogyes_endre.jpg",
     "docx_file": "Hőgyes Endre (Általános kór- és gyógytan).docx",
     "bio": "<p><b>Dr. Hőgyes Endre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Általános kór- és gyógytan kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -755,7 +755,7 @@
     "years": "1900 – 1980",
     "dept": "Pulmonológiai Klinika",
     "featured": false,
-    "img": "kepek/dr_hut_s_imre.jpg",
+    "img": "kepek/hutas_imre.jpg",
     "docx_file": "Hutás Imre (Pulmonológiai Klinika).docx",
     "bio": "<p><b>Dr. Hutás Imre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Pulmonológiai Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -785,7 +785,7 @@
     "years": "1900 – 1980",
     "dept": "Szemészeti Klinika",
     "featured": false,
-    "img": "kepek/dr_ifj_imre_j_zsef.jpg",
+    "img": "kepek/imre_jozsef.jpg",
     "docx_file": "Ifj. Imre József (Szemészeti Klinika).docx",
     "bio": "<p><b>Dr. Ifj. Imre József orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Szemészeti Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -835,7 +835,7 @@
     "years": "1900 – 1980",
     "dept": "Fogorvostudományi Kar",
     "featured": false,
-    "img": "kepek/dr_ka_n_mikl_s.jpg",
+    "img": "kepek/kaan_miklos.jpg",
     "docx_file": "Kaán Miklós (Fogorvostudományi Kar).docx",
     "bio": "<p><b>Dr. Kaán Miklós orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Fogorvostudományi Kar kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -845,7 +845,7 @@
     "years": "1900 – 1980",
     "dept": "Gyermekgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_k_lm_nchey_roz_lia.jpg",
+    "img": "kepek/kalmanchey_rozalia.jpg",
     "docx_file": "Kálmánchey Rozália (Gyermekgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Kálmánchey Rozália orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Gyermekgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -855,7 +855,7 @@
     "years": "1900 – 1980",
     "dept": "Szülészeti és Nőgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_k_zdm_rky_tivadar.jpg",
+    "img": "kepek/kezdmarky_tivadar.jpg",
     "docx_file": "Kézdmárky Tivadar (Szülészeti és Nőgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Kézdmárky Tivadar orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Szülészeti és Nőgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -865,7 +865,7 @@
     "years": "1900 – 1980",
     "dept": "Bőr-, Nemikórtani és Bőronkológiai Klinika",
     "featured": false,
-    "img": "kepek/dr_kir_ly_k_lm_n.jpg",
+    "img": "kepek/kiraly_kalman.jpg",
     "docx_file": "Király Kálmán (Bőr-, Nemikórtani és Bőronkológiai Klinika).docx",
     "bio": "<p><b>Dr. Király Kálmán orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Bőr-, Nemikórtani és Bőronkológiai Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -875,7 +875,7 @@
     "years": "1900 – 1980",
     "dept": "Szülészeti és Nőgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_kiszel_j_nos.jpg",
+    "img": "kepek/kiszel_janos.jpg",
     "docx_file": "Kiszel János (Szülészeti és Nőgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Kiszel János orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Szülészeti és Nőgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -945,7 +945,7 @@
     "years": "1900 – 1980",
     "dept": "Szülészeti és Nőgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_kubinyi_p_l.jpg",
+    "img": "kepek/kubinyi_pal.jpg",
     "docx_file": "Kubinyi Pál (Szülészeti és Nőgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Kubinyi Pál orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Szülészeti és Nőgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -1075,7 +1075,7 @@
     "years": "1900 – 1980",
     "dept": "Neurológiai Klinika",
     "featured": false,
-    "img": "kepek/dr_papp_m_ty_s_imre.jpg",
+    "img": "kepek/papp_matyas_imre.jpg",
     "docx_file": "Papp Mátyás Imre (Neurológiai Klinika).docx",
     "bio": "<p><b>Dr. Papp Mátyás Imre orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Neurológiai Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
@@ -1115,7 +1115,7 @@
     "years": "1900 – 1980",
     "dept": "Gyermekgyógyászati Klinika",
     "featured": false,
-    "img": "kepek/dr_polcz_alaine.jpg",
+    "img": "kepek/polcz_alaine.jpg",
     "docx_file": "Polcz Alaine (Gyermekgyógyászati Klinika).docx",
     "bio": "<p><b>Dr. Polcz Alaine orvos, egyetemi oktató</b></p><p>A Semmelweis Egyetem Gyermekgyógyászati Klinika kiemelkedő gyógyítója és kutatója.</p>"
   },
