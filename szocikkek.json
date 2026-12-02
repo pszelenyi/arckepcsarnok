@@ -33,17 +33,6 @@
     "summary": "Fogorvos, klinikaigazgató egyetemi tanár, az MTA doktora, FOK dékán. Az orális prevenció és cariológia nemzetközileg elismert kutatója, a fehér léziók, leukoplakia, orális  precancerosisok kutatásában WHO kollaborációs centrumot vezetett."
   },
   {
-    "id": "bokai_jun",
-    "name": "Dr. Bókai János jun.",
-    "years": "1858 – 1937",
-    "dept": "Gyermekgyógyászati Klinika",
-    "featured": true,
-    "img": "kepek/bokai_janos_jun.jpg",
-    "docx_file": "Bókai János jun. (Gyermekgyógyászati Klinika).docx",
-    "bio": "<p><b>Bókai János jun. (Pest, 1858. április 19. – Budapest, 1937. július 6.) gyermekgyógyász, akadémikus, egyetemi tanár</b></p><p>Nemzetközileg is kiemelkedő és elismert klinikus volt; a kor vezető haláloka, a diftéria kezelése végigkísérte életét.</p><p><b>Intézmény:</b><br>Stefánia Gyermekkórház (1883–1929)</p><p><b>Kiemelkedő munkássága:</b><br>1890 augusztusában először végzett Magyarországon intubációt diftériás gyereknél. Folyamatos kapcsolatot tartott az első orvosi Nobel-díjat megkapó Behringgel, és elsők között szerezte be és alkalmazta Magyarországon a diftéria gyógysavót, amely a passzív immunizálás első klinikai alkalmazása volt. Az intubáció és a szérum együttes alkalmazásával a korábbi 90%-os halálozást sikerült 10% köré csökkentenie Magyarországon. Bókay nevéhez fűződik a bárányhimlő és az övsömör közötti oki összefüggés leírása abban az időben, amikor a vírusokat még nem fedezték fel. Nagy feltűnést és visszhangot keltettek a gyermekkori vesekövességről tett klinikai megfigyelései is. 1899-ben röntgenlaboratórium nyílt meg a kórházában, ami az egyik első volt Magyarországon. Az egyetem orvosi fakultása csak 8 évvel később, 1907-ben létesített röntgenlaboratóriumot.</p><p><b>Közéleti tisztségei, szakmai társasági tagságai, fontosabb kitüntetései:</b><br>Bókay János tagja volt a Magyar Tudományos Akadémiának. Több nemzetközi akadémia és tudományos társaság tüntette ki: a Római Orvosi Akadémia (1905), a Bécsi Belgyógyász és Gyermekorvos Társaság (1910), a Német Gyermekorvosok Társasága (1925), a Halle-ban székelő Leopoldina Akadémia (1925) és a Budapesti Orvosegyesület (1929). Tiszteleti tagja lett az Amerikai Egyesült Államokban létrehozott gyermekorvos társaságnak is.</p>",
-    "summary": "Gyermekgyógyász, akadémikus, egyetemi tanár. Nemzetközileg is kiemelkedő és elismert klinikus volt; a kor vezető haláloka, a diftéria kezelése végig kísérte életét."
-  },
-  {
     "id": "bokai_sen",
     "name": "Dr. Bókai János sen.",
     "years": "1822 – 1884",
@@ -54,7 +43,18 @@
     "bio": "<p><b>Bókai János sen. (szül. Bock János; 1822. május 18. Igló – 1884. október 20. Budapest) gyermekgyógyász, egyetemi tanár</b></p><p>Az integrált gyermekgyógyászat nemzetközi hírű megteremtője. Nevéhez köthető, hogy a magyar gyermekorvoslás teljes értékűen be tudott kapcsolódni az európai vérkeringésbe.</p><p><b>Intézmények:</b><br>Pesti Szegénygyermek Kórház (1847–1883), Stefánia Gyermekkórház (1883)</p><p><b>Kiemelkedő tevékenységei, munkássága:</b><br>Tudományos munkássága széleskörű volt; írt a garat mögötti tályogról, a férfi és női nemi szervek egyes fejlődési rendellenességeiről, a gyermekkor végbél-megbetegedéseiről. Idegen nyelvre is lefordították a gyermekkori sebészeti bélbetegségekre, húgy- és ivarszervi betegségekre vonatkozó tanulmányait. Tanulmányokat írt a vörhenyről (skarlát) és a kanyaróról is. Ezek a német szaklapokban is megjelent tudományos munkák az ő és a gyermekkórház nevét Európa-szerte ismertté tették. Bókai Jánosban az integrált gyermekgyógyászat megteremtőjét is tisztelnünk kell, neki köszönhetjük azt, hogy a gyermekgyógyászat integráló szakma maradt, és a gyermekkor sajátos élettani szabályozásait figyelembe véve, a társzakmák megtermékenyítő jelenléte is hatni tud fejlődésére. Megelőzte korát, amikor a konziliáriusok bevonásával a szakma integritását építette ki. Gondolata az volt, hogy minél több kiváló orvost kell megnyernie arra a célra, hogy a gyermekgyógyászat határterületeit is jól lehessen művelni ott, ahol a beteg gyermek van. Ő volt a pesti egyetemen a gyermekgyógyászat első nyilvános rendes tanára.</p><p><b>Közéleti tisztségei, szakmai társasági tagságai, fontosabb kitüntetései:</b><br>Aktív munkatársa volt az Orvosi Hetilapnak (1857-től, azaz keletkezésétől), a Zeitschrift für Natur- und Heilkunde-nak (1859), a Jahrbuch für Kinderheilkunde-nek (1871–76, 1880–81), a Pester Medizinische Chirurgische Presse-nek (1871, 1879, 1881), a tübingeni Handbuch für Kinderkrankheiten-nek. Az európai gyermekorvosok átfogó kézkönyvének egyik szerzője volt (Handbuch der Kinderkrankheiten, 1877). Az Országos Közegészségügyi Tanács tagja, 1868 és 1874 között a Pesti Királyi Orvosegyesület elnöki tisztét töltötte be. Éveken át irányította az Országos Központi Védhimlő Intézetet. Ferenc József király „királyi tanácsosi” címet adományozott Bókainak.</p>",
     "summary": "Gyermekgyógyász, egyetemi tanár, az integrált gyermekgyógyászat nemzetközi hírű megteremtője. Nevéhez köthető, hogy a magyar gyermekorvoslás teljes értékűen be tudott kapcsolódni az európai vérkeringésbe."
   },
-  {
+   {
+    "id": "bokai_jun",
+    "name": "Dr. Bókai János jun.",
+    "years": "1858 – 1937",
+    "dept": "Gyermekgyógyászati Klinika",
+    "featured": true,
+    "img": "kepek/bokai_janos_jun.jpg",
+    "docx_file": "Bókai János jun. (Gyermekgyógyászati Klinika).docx",
+    "bio": "<p><b>Bókai János jun. (Pest, 1858. április 19. – Budapest, 1937. július 6.) gyermekgyógyász, akadémikus, egyetemi tanár</b></p><p>Nemzetközileg is kiemelkedő és elismert klinikus volt; a kor vezető haláloka, a diftéria kezelése végigkísérte életét.</p><p><b>Intézmény:</b><br>Stefánia Gyermekkórház (1883–1929)</p><p><b>Kiemelkedő munkássága:</b><br>1890 augusztusában először végzett Magyarországon intubációt diftériás gyereknél. Folyamatos kapcsolatot tartott az első orvosi Nobel-díjat megkapó Behringgel, és elsők között szerezte be és alkalmazta Magyarországon a diftéria gyógysavót, amely a passzív immunizálás első klinikai alkalmazása volt. Az intubáció és a szérum együttes alkalmazásával a korábbi 90%-os halálozást sikerült 10% köré csökkentenie Magyarországon. Bókay nevéhez fűződik a bárányhimlő és az övsömör közötti oki összefüggés leírása abban az időben, amikor a vírusokat még nem fedezték fel. Nagy feltűnést és visszhangot keltettek a gyermekkori vesekövességről tett klinikai megfigyelései is. 1899-ben röntgenlaboratórium nyílt meg a kórházában, ami az egyik első volt Magyarországon. Az egyetem orvosi fakultása csak 8 évvel később, 1907-ben létesített röntgenlaboratóriumot.</p><p><b>Közéleti tisztségei, szakmai társasági tagságai, fontosabb kitüntetései:</b><br>Bókay János tagja volt a Magyar Tudományos Akadémiának. Több nemzetközi akadémia és tudományos társaság tüntette ki: a Római Orvosi Akadémia (1905), a Bécsi Belgyógyász és Gyermekorvos Társaság (1910), a Német Gyermekorvosok Társasága (1925), a Halle-ban székelő Leopoldina Akadémia (1925) és a Budapesti Orvosegyesület (1929). Tiszteleti tagja lett az Amerikai Egyesült Államokban létrehozott gyermekorvos társaságnak is.</p>",
+    "summary": "Gyermekgyógyász, akadémikus, egyetemi tanár. Nemzetközileg is kiemelkedő és elismert klinikus volt; a kor vezető haláloka, a diftéria kezelése végig kísérte életét."
+  },
+ {
     "id": "fodor",
     "name": "Dr. Fodor József",
     "years": "1843 – 1901",
