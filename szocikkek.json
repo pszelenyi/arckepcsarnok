@@ -179,12 +179,13 @@
     "id": "straub_f_bruno",
     "name": "Dr. Straub F. Brúnó",
     "years": "1914 – 1996",
-    "dept": "Molekuláris Biológiai Tanszék",
+    "dept": "Orvosi Vegytani Intézet",
     "featured": true,
     "img": "kepek/straub_f_bruno.jpg",
-    "docx_file": "Straub F. Brúnó (Molekuláris Biológiai Tanszék) --.docx",
+    "docx_file": "- Straub F. Brúnó (Molekuláris Biológiai Tanszék) -docx",
     "bio": "<p><b>Straub F. Brúnó (Nagyvárad, 1914. január 5. – Budapest, 1996. február 15.) biokémikus, egyetemi tanár. Szent-Györgyi Albert legsikeresebb tanítványainak egyike, az aktin fehérje felfedezője. 1949-ben megalapította az Egyetem Orvosi Vegytani Intézetét, majd 1970-ben az MTA Szegedi Biológiai Központot. 1988-1989 között a Magyar Népköztársaság Elnöki Tanácsának utolsó elnöke volt.</p><p><b>Intézmények:</b><br>Szent-Györgyi Albert utóda volt a szegedi Orvosi Vegytani Intézet élén, majd 1948-ban meghívták, hogy alapítsa meg Budapesten az Orvosi Vegytani Intézetet, amit 1949-1970 között vezetett. Legjelentősebb tudományos közéleti teljesítménye az MTA Szegedi Biológiai Központ létrehozása, amelynek 1970-1978 között az első főigazgatója volt.</p><p><b>Kiemelkedő tevékenységei, munkássága:</b><br>Legfontosabb tudományos sikereit pályafutása első éveiben, experimentális kutatóként Szent-Györgyi Albert irányításával Szegeden érte el az izomkontrakcióban alapvető szerepet játszó aktin fehérje felfedezésével és a Straub-féle diaforáz enzim leírásával. Egyetemünkön kialakította az előzmények nélkül újonnan indított orvosi kémia tantárgy teljes gyakorlati és elméleti tematikáját, megszervezte oktatását, megírta a tárgy első tankönyveit. 1963-ban – Magyarországon elsőként – bevezette a kizárólag írásban, feleletválogatós tesztekkel végzett egyetemi vizsgáztatást. Budapesti működése alatt az általa vezetett Intézet volt a legproduktívabb hazai biokémiai kutatóhely. Tanítványai egy részével alapították 1970-ben Szegeden az MTA Szegedi Biológiai Központ Biokémiai Intézetét. Az enzimek szubsztrátkötésének fluktuációs modelljét második feleségével, Szabolcsi Gertrúddal közösen az MTA Biokémiai Intézetéből közölték. Több igen jelentős életművet alkotó tudós (pld Ullmann Ágnes, Venetiáner Pál) tekintette őt mesterének.</p><p><b>Közéleti tisztségei:</b><br>Két alkalommal volt az MTA alelnöke. Kétszeres Kossuth-díjas. Kora meghatározó tudománypolitikai személyiségei közé tartozott. Politikai szerepvállalásai közül kiemelhető, hogy 1985-1990 között parlamenti képviselő és 1988-1989 között a Magyar Népköztársaság Elnöki Tanácsának utolsó elnöke volt. Életében és halála után számos szakmai és politikai támadás érte, amelyek egy részének megalapozottsága vitatható.</p>"
-  },
+    "summary": "Biokémikus, egyetemi tanár. Szent-Györgyi Albert legsikeresebb tanítványainak egyike, az aktin fehérje felfedezője. 1949-ben megalapította az Egyetem Orvosi Vegytani Intézetét, majd 1970-ben az MTA Szegedi Biológiai Központot. 1988-1989 között a Magyar Népköztársaság Elnöki Tanácsának utolsó elnöke volt."
+ },
   {
     "name": "Dr. Szent-Györgyi Albert",
     "years": "1893 – 1986",
